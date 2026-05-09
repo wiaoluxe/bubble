@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>对话编辑器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="phone-container">
+        <!-- 顶部状态栏（模拟手机） -->
+        <div class="status-bar">
+            <span>17:30</span>
+            <span>4G</span>
+        </div>
+
+        <!-- 对话主体 -->
+        <div class="chat-window">
+            
+            <!-- 消息示例：图片消息 -->
+            <div class="msg-group left">
+                <div class="avatar-box">
+                    <img src="avatar.jpg" class="avatar">
+                </div>
+                <div class="content-box">
+                    <div class="user-info">
+                        <span class="badge">ARTIST</span>
+                        <span class="name">애리</span>
+                    </div>
+                    <div class="img-bubble">
+                        <img src="605c1488361ae08e70ef6b3183d89a60.jpg" class="post-img">
+                    </div>
+                    <span class="time">15:29</span>
+                </div>
+            </div>
+
+            <!-- 消息示例：文字消息 -->
+            <div class="msg-group left">
+                <div class="avatar-box">
+                    <img src="avatar.jpg" class="avatar">
+                </div>
+                <div class="content-box">
+                    <div class="user-info">
+                        <span class="badge">ARTIST</span>
+                        <span class="name">애리</span>
+                    </div>
+                    <!-- contenteditable 让文字可以直接点击编辑 -->
+                    <div class="bubble" contenteditable="true">
+                        이거 진짜 인정 ㅋ
+                    </div>
+                    <div class="bubble subtitle" contenteditable="true">
+                        这个我真的承认哈哈
+                    </div>
+                    <span class="time">15:29</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
